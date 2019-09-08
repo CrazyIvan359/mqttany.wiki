@@ -1,1 +1,49 @@
-Welcome to the mqttany wiki!
+# MQTTany
+
+MQTTany aims to make it easier to connect things to an MQTT broker. It is a
+collection of modules that each provide support for connecting one thing.
+
+Get started on the [Installation](Installation)
+page or get the latest version from the
+[Releases](https://github.com/CrazyIvan359/mqttany/releases) page.
+
+<br>
+
+**Note**
+
+If you are using Python version older than `3.5.4` you may see errors like the
+one shown below. This is a Python bug that can be fixed by upgrading to Python
+`3.5.4` or higher.
+
+```none
+Exception ignored in: <function WeakValueDictionary.__init__.<locals>.remove at 0x7fc874a876a8>
+Traceback (most recent call last):
+File "/usr/lib/python3.5/weakref.py", line 117, in remove
+TypeError: 'NoneType' object is not callable
+```
+
+<br>
+<br>
+<br>
+
+## License
+
+Copyright (c) 2019 MQTTany contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

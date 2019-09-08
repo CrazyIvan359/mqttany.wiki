@@ -1,0 +1,153 @@
+# GPIO Module
+
+The GPIO module provides access to the GPIO pins of single board computers.
+Current only the Raspberry Pi 3 boards are supported.
+
+<br>
+
+## Configuration
+
+Optional settings are commented out, default values are shown.
+
+```yaml
+gpio:
+
+  #topic: '{module_name}'
+  #topic set: 'set'
+  #topic get: 'get'
+  #topic poll: 'poll'
+  #payload on: 'ON'
+  #payload off: 'OFF'
+  #polling interval: 0.0
+  #debounce: 200
+
+  single_pin:
+    pin: 13
+    #topic: '{pin}'
+    #direction: 'input'
+    #interrupt: 'none'
+    #resistor: 'off'
+    #invert: false
+
+  multiple_pins:
+    pin: [ 20, 21 ]
+    #topic: '{pin}'
+    #topic: []    # can also provide a matching list of topics
+    #first index: 0
+    #direction: 'input'
+    #interrupt: 'none'
+    #resistor: 'off'
+    #invert: false
+```
+
+<br>
+
+### Module Settings
+
+#### `topic`
+
+Module topic to use for relative topics. Optional, default `{module_name}`.
+
+#### `topic set`
+
+Commands to set pins configured as outputs should be sent to the pin topic plus
+this topic. Default topics result in `{root_topic}/{module_topic}/{pin}/set`.
+Optional, default `set`.
+
+#### `topic get`
+
+Any message received on a pin topic plus this topic will result in the
+immediate publishing of the pin's state. Default topics result in
+`{root_topic}/{module_topic}/{pin}/get`. Optional, default `get`.
+
+#### `topic poll`
+
+Any message received on this topic will trigger all pin states to be published.
+Default topics result in `{root_topic}/{module_topic}/poll`. Optional, default
+`poll`.
+
+#### `payload on`
+
+Message content to consider as *On* (case sensitive). Optional, default `ON`.
+
+#### `payload off`
+
+Message content to consider as *Off* (case sensitive). Optional, default `OFF`.
+
+#### `polling interval`
+
+Interval in seconds to publish all pin states. Optional, default `0.0` (off).
+
+#### `debounce`
+
+Pin change interrupt debounce time in milliseconds. Optional, default `200`.
+
+<br>
+
+### Single Pin Definition
+
+Pin configuration section names must be unique and are used only in logging and
+for the `{pin_name}` substitution in topics. The following settings are for
+single GPIO pin definitions:
+
+#### `pin`
+
+GPIO pin number.
+
+#### `topic`
+
+Topic for the pin. Optional, default `{pin}`.
+
+#### `direction`
+
+Pin direction, can be `input` or `output`. Optional, default `input`.
+
+#### `interrupt`
+
+Pin change interrupt, can be `rising`, `falling`, `both`, or `none`. Optional
+default `none`.
+
+#### `resistor`
+
+Pin pull resistor for inputs, can be `pullup`, `pulldown` (if supported), or
+`off`. Optional, default `off`.
+
+#### `invert`
+
+Logic invert flag, can be `true` or `false`. Setting to `true` means that logic
+*LOW = ON*. Optional, default `false`.
+
+<br>
+
+### Multiple Pin Definition
+
+It is also possible to define settings for several GPIO pins at the same time.
+Settings from single pin definitions apply here also, except those shown below.
+
+#### `pin`
+
+Instead of a single GPIO pin number you can specify a list of pins.
+
+#### `topic`
+
+For multiple pin definitions, topic can be a single topic or a list of topics
+the same length as the list of pins. An additional substitution `{index}` is
+available when a list of pin numbers is given. It corresponds to the pin's
+index in the list plus *first index*. Optional, default `{pin}`.
+
+#### `first index`
+
+Will be added to pin number's index in the list of pins when subsituting
+`{index}` in topics. Optional, default `0`.
+
+<br>
+
+## Substitutions
+
+The following additional substitutions are available for pin topics:
+
+*   `{pin}` will be replaced with the pin number.
+*   `{pin:02d}` is the same as above, but will left pad the pin number with 0's.
+*   `{pin_name}` will be replaced with the pin definition section name.
+*   `{index}` will be replaced with the pin's index in the list of pin numbers,
+    plus *first index*. For single pin definitions this will be blank.
