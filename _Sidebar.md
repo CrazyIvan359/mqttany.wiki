@@ -5,6 +5,6 @@
 [Change Log](https://github.com/CrazyIvan359/mqttany/blob/master/CHANGELOG.md)
 
 ### Modules
-* [MQTT](Modules/MQTT)
-* [GPIO](Modules/GPIO)
-* [MCP230xx](Modules/MCP230xx)
+* [MQTT](Module-MQTT)
+* [GPIO](Module-GPIO)
+* [MCP230xx](Module-MCP230xx)
