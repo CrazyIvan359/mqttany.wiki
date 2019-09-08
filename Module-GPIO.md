@@ -1,5 +1,3 @@
-# GPIO Module
-
 The GPIO module provides access to the GPIO pins of single board computers.
 Current only the Raspberry Pi 3 boards are supported.
 

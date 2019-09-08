@@ -1,5 +1,3 @@
-# MCP230xx Module
-
 The MCP230xx module provides access to MCP23017 and MCP23008 devices over I2C
 Current only the Raspberry Pi 3 boards are supported.
 

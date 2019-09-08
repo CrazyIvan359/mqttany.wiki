@@ -1,5 +1,3 @@
-# Launching MQTTany
-
 The simplest way to launch MQTTany is from the command line:
 
 ```shell

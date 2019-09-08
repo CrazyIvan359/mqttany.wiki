@@ -1,6 +1,6 @@
 [Home](Home)  
-[Installation](Installation)  
-[Launching](Launching)  
+[Installation](Installing-MQTTany)  
+[Launching](Launching-MQTTany)  
 [Releases](https://github.com/CrazyIvan359/mqttany/releases)  
 [Change Log](https://github.com/CrazyIvan359/mqttany/blob/master/CHANGELOG.md)
 

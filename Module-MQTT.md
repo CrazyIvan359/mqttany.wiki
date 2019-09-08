@@ -1,5 +1,3 @@
-# MQTT Module
-
 The MQTT module wraps the Paho MQTT Client library and provides a pub/sub
 interface for other modules. This module should always have a section in the 
 configuration file, otherwise MQTTany will not do anything useful.
