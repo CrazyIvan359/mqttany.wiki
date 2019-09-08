@@ -1,5 +1,3 @@
-# Installation
-
 There is no installation script at this time, so you will need to clone the
 GitHub repository. The recommended location to clone the repo to is
 `/opt/mqttany`, these instructions will assume this location.
