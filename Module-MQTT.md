@@ -16,7 +16,7 @@ anything prepended to them. The leading `/` will be removed before publishing.
 
 <br>
 
-### Substitutions
+## Substitutions
 
 All topics will have the following substitutions applied. Modules can also add
 other subtitutions.
