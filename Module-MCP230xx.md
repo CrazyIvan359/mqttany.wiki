@@ -9,6 +9,26 @@ pip3 install -r requirements-mcp230xx.txt
 
 <br>
 
+## Substitutions
+
+The following additional substitutions are available for device and pin topics:
+
+*   `{device_name}` will be replaced with the device definition section name.
+*   `{device_topic}` will be replaced with the device's topic.
+*   `{bus_id}` will be replaced with the device's bus id.
+*   `{address:02d}` will be replaced with the device's address as a decimal number.
+*   `{address:02x}` will be replaced with the device's address as a hexadecimal number.
+
+The following additional substitutions are available for pin topics only:
+
+*   `{pin}` will be replaced with the pin number.
+*   `{pin:02d}` is the same as above, but will left pad the pin number with 0's.
+*   `{pin_name}` will be replaced with the pin definition section name.
+*   `{index}` will be replaced with the pin's index in the list of pin numbers,
+    plus *first index*. For single pin definitions this will be blank.
+
+<br>
+
 ## Configuration
 
 Optional settings are commented out, default values are shown.
@@ -168,23 +188,3 @@ index in the list plus *first index*. Optional, default `{pin}`.
 
 Will be added to pin number's index in the list of pins when subsituting
 `{index}` in topics. Optional, default `0`.
-
-<br>
-
-## Substitutions
-
-The following additional substitutions are available for device and pin topics:
-
-*   `{device_name}` will be replaced with the device definition section name.
-*   `{device_topic}` will be replaced with the device's topic.
-*   `{bus_id}` will be replaced with the device's bus id.
-*   `{address:02d}` will be replaced with the device's address as a decimal number.
-*   `{address:02x}` will be replaced with the device's address as a hexadecimal number.
-
-The following additional substitutions are available for pin topics only:
-
-*   `{pin}` will be replaced with the pin number.
-*   `{pin:02d}` is the same as above, but will left pad the pin number with 0's.
-*   `{pin_name}` will be replaced with the pin definition section name.
-*   `{index}` will be replaced with the pin's index in the list of pin numbers,
-    plus *first index*. For single pin definitions this will be blank.

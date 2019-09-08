@@ -14,6 +14,8 @@ topic (ex. `{root_topic}/{module_topic}/example_topic`).
 Topics starting with a `/` will be treated as absolute topics and will not have
 anything prepended to them. The leading `/` will be removed before publishing.
 
+<br>
+
 ### Substitutions
 
 All topics will have the following substitutions applied. Modules can also add
