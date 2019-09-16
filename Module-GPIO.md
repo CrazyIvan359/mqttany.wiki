@@ -30,8 +30,7 @@ gpio:
 
   #topic: '{module_name}'
   #topic set: 'set'
-  #topic get: 'get'
-  #topic poll: 'poll'
+  #topic get: 'poll'
   #payload on: 'ON'
   #payload off: 'OFF'
   #polling interval: 0.0
@@ -74,13 +73,9 @@ Optional, default `set`.
 
 Any message received on a pin topic plus this topic will result in the
 immediate publishing of the pin's state. Default topics result in
-`{root_topic}/{module_topic}/{pin}/get`. Optional, default `get`.
-
-#### `topic poll`
-
-Any message received on this topic will trigger all pin states to be published.
-Default topics result in `{root_topic}/{module_topic}/poll`. Optional, default
-`poll`.
+`{root_topic}/{module_topic}/poll` for all pins and
+`{root_topic}/{module_topic}/{pin}/poll` for individual pins.
+Optional, default `poll`.
 
 #### `payload on`
 
