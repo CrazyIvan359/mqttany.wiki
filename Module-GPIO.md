@@ -4,7 +4,14 @@ Current only the Raspberry Pi 3 boards are supported.
 Install the module requirements by running:
 
 ```shell
-pip3 install -r requirements-gpio.txt
+pip3 install -r requirements/gpio.txt
+```
+
+Use the command from the list below that matches your hardware:
+
+```shell
+# Raspberry Pi 3
+pip3 install -r requirements/gpio-rpi.txt
 ```
 
 <br>

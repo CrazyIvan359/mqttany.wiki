@@ -21,7 +21,7 @@ GitHub repository. The recommended location to clone the repo to is
 3.  Next we need to make sure all of the requirements to run MQTTany are met.
 
     ```shell
-    pip3 install -r requirements.txt
+    pip3 install -r requirements/mqttany.txt
     ```
 
 4.  Lastly we need to copy the configuration file to where MQTTany expects it.

@@ -4,7 +4,7 @@ Currently only the Raspberry Pi 3 boards are supported.
 Install the module requirements by running:
 
 ```shell
-pip3 install -r requirements-mcp230xx.txt
+pip3 install -r requirements/mcp230xx.txt
 ```
 
 <br>
