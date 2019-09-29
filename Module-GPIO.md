@@ -103,7 +103,7 @@ Interval in seconds to publish all pin states. Optional, default `0.0` (off).
 
 #### `debounce`
 
-Pin change interrupt debounce time in milliseconds. Optional, default `200`.
+Pin change interrupt debounce time in milliseconds. Optional, default `50`.
 
 <br>
 
