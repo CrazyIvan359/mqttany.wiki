@@ -1,5 +1,5 @@
 The GPIO module provides access to the GPIO pins of single board computers.
-Current only the Raspberry Pi 3 boards are supported.
+See below for a list of supported boards.
 
 Install the module requirements by running:
 
@@ -7,12 +7,10 @@ Install the module requirements by running:
 pip3 install -r requirements/gpio.txt
 ```
 
-Use the command from the list below that matches your hardware:
+## Supported Boards
 
-```shell
-# Raspberry Pi 3
-pip3 install -r requirements/gpio-rpi.txt
-```
+**[Raspberry Pi](Module-GPIO-Raspberry-Pi)**
+- All up to 3B+ should work, but not all have been tested.
 
 <br>
 
@@ -35,6 +33,7 @@ Optional settings are commented out, default values are shown.
 ```yaml
 gpio:
 
+  #mode: 'SOC'
   #topic: '{module_name}'
   #topic set: 'set'
   #topic get: 'poll'
@@ -65,6 +64,12 @@ gpio:
 <br>
 
 ### Module Settings
+
+#### `mode`
+
+GPIO numbering scheme, can be `SOC` (BCM), `BOARD`, or `WIRINGPI`. See the
+[Board](#supported-boards) pages above for available pins and their number in
+each mode. Optional, default `SOC`.
 
 #### `topic`
 
