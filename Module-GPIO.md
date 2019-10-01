@@ -49,6 +49,7 @@ gpio:
     #interrupt: 'none'
     #resistor: 'off'
     #invert: false
+    #initial state: '{payload_off}'
 
   multiple_pins:
     pin: [ 20, 21 ]
@@ -59,6 +60,7 @@ gpio:
     #interrupt: 'none'
     #resistor: 'off'
     #invert: false
+    #initial state: '{payload_off}'
 ```
 
 <br>
@@ -139,6 +141,11 @@ Pin pull resistor for inputs, can be `pullup`, `pulldown` (if supported), or
 
 Logic invert flag, can be `true` or `false`. Setting to `true` means that logic
 *LOW = ON*. Optional, default `false`.
+
+#### `initial state`
+
+Intial state to set the pin to, must be one of *payload on* or *payload off*.
+Optional, default `{payload_off}`.
 
 <br>
 
