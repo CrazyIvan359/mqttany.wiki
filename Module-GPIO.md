@@ -37,6 +37,7 @@ gpio:
   #topic: '{module_name}'
   #topic set: 'set'
   #topic get: 'poll'
+  #topic pulse: 'pulse'
   #payload on: 'ON'
   #payload off: 'OFF'
   #polling interval: 0.0
@@ -90,6 +91,22 @@ immediate publishing of the pin's state. Default topics result in
 `{root_topic}/{module_topic}/poll` for all pins and
 `{root_topic}/{module_topic}/{pin}/poll` for individual pins.
 Optional, default `poll`.
+
+#### `topic pulse`
+
+Messages received on a pin topic plus this topic allow you to *pulse* a pin
+for a specified period of time. Any messages to *pulse* or *set* for the pin
+will cancel a running pulse timer. Optional, default `pulse`.
+
+Message payload must be one of the following:
+* An integer represent the time in milliseconds to pulse the pin. The pin will
+  be set to the opposite of it's current state for the delay, then back to it's
+  original state.
+* A comma separated time and state, ex. `500, ON` to allow specifying the
+  state. State should be either *payload on* or *payload off*.
+* A JSON string with the time and optionally the state, ex.
+  `{"time": 500, "state": "ON"}`. State should be either *payload on* or
+  *payload off*.
 
 #### `payload on`
 
