@@ -1,5 +1,5 @@
 The GPIO module provides access to the GPIO pins of single board computers.
-See below for a list of supported boards.
+See below for a list of supported boards that this module can be used with.
 
 Install the module requirements by running:
 
@@ -7,12 +7,12 @@ Install the module requirements by running:
 pip3 install -r requirements/gpio.txt
 ```
 
+<br>
+
 ## Supported Boards
 
 **[Raspberry Pi](Module-GPIO-Raspberry-Pi)**
 - All up to 3B+ should work, but not all have been tested.
-
-<br>
 
 ## Substitutions
 
