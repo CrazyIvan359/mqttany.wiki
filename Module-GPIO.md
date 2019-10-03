@@ -41,7 +41,7 @@ gpio:
   #payload on: 'ON'
   #payload off: 'OFF'
   #polling interval: 0.0
-  #debounce: 200
+  #debounce: 50
 
   single_pin:
     pin: 13
