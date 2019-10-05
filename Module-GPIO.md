@@ -14,6 +14,16 @@ pip3 install -r requirements/gpio.txt
 **[Raspberry Pi](Module-GPIO-Raspberry-Pi)**
 - All up to 3B+ should work, but not all have been tested.
 
+**[Odroid](Module-GPIO-Odroid)**
+* [Odroid C1](Module-GPIO-Odroid#odroid-c1c1)
+* [Odroid C1+](Module-GPIO-Odroid#odroid-c1c1)
+* [Odroid C2](Module-GPIO-Odroid#odroid-c2)
+* [Odroid XU3](Module-GPIO-Odroid#odroid-xu3)
+* [Odroid XU4](Module-GPIO-Odroid#odroid-xu3)
+* [Odroid N2](Module-GPIO-Odroid#odroid-n2)
+
+<br>
+
 ## Substitutions
 
 The following additional substitutions are available for pin topics:
