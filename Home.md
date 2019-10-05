@@ -12,6 +12,7 @@ page or download the latest
 Allows you to control GPIO pins on single board computers.  
 Supported boards:
 - Raspberry Pi - all up to 3B+ should work, but not all have been tested.
+- Odroid - C1, C1+, C2, XU3, XU4, and N2 should work, but not all have been tested.
 
 ### MCP230xx
 

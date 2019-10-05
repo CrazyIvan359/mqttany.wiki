@@ -15,12 +15,12 @@ pip3 install -r requirements/gpio.txt
 - All up to 3B+ should work, but not all have been tested.
 
 **[Odroid](Module-GPIO-Odroid)**
-* [Odroid C1](Module-GPIO-Odroid#odroid-c1c1)
-* [Odroid C1+](Module-GPIO-Odroid#odroid-c1c1)
+* [Odroid C1](Module-GPIO-Odroid#odroid-c1c1) *(untested)*
+* [Odroid C1+](Module-GPIO-Odroid#odroid-c1c1) *(untested)*
 * [Odroid C2](Module-GPIO-Odroid#odroid-c2)
-* [Odroid XU3](Module-GPIO-Odroid#odroid-xu3)
-* [Odroid XU4](Module-GPIO-Odroid#odroid-xu3)
-* [Odroid N2](Module-GPIO-Odroid#odroid-n2)
+* [Odroid XU3](Module-GPIO-Odroid#odroid-xu3) *(untested)*
+* [Odroid XU4](Module-GPIO-Odroid#odroid-xu3) *(untested)*
+* [Odroid N2](Module-GPIO-Odroid#odroid-n2) *(untested)*
 
 <br>
 

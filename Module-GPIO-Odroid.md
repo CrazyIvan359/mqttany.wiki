@@ -2,7 +2,7 @@ Support for several Odroid boards has been added to the GPIO module.
 
 * [Odroid C1](#odroid-c1c1) *(untested)*
 * [Odroid C1+](#odroid-c1c1) *(untested)*
-* [Odroid C2](#odroid-c2) *(untested)*
+* [Odroid C2](#odroid-c2)
 * [Odroid XU3](#odroid-xu3) *(untested)*
 * [Odroid XU4](#odroid-xu3) *(untested)*
 * [Odroid N2](#odroid-n2) *(untested)*
