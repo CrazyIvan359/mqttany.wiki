@@ -12,3 +12,6 @@
 * [MCP230xx](Module-MCP230xx)
 * [OneWire](Module-OneWire)
   * [Devices](Module-OneWire-Devices)
+* [LED](Module-LED)
+  * [Interfaces](Module-LED-Interfaces)
+  * [Animations](Module-LED-Animations)
